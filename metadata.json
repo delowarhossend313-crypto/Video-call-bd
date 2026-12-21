@@ -1,0 +1,6 @@
+{
+  "name": "Video Call BD",
+  "description": "Real-time messaging, voice, and video calling app with Bengali and English support, Firebase Firestore backend, and WebRTC calls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
